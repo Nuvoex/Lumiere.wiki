@@ -5,7 +5,7 @@ Lumiere remove all boiler platter code in activity creation.
 #Feature 
 * **LumiereBaseActivity**
 
-    LumiereBaseActivity contain inbuilt Appbar,Toolbar, NavigationDrawer, Fragment transaction initialisation. you can enable/disable any of these with simple function override. 
+    LumiereBaseActivity contain inbuilt App Bar, Toolbar, Navigation Drawer, Fragment transaction initialisation and permission support. You can enable/disable any of these with simple function override. 
 
 * **LumiereBaseFragment**
 
